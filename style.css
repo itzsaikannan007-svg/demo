@@ -1,0 +1,114 @@
+
+body{
+  margin:0;
+  background: linear-gradient(135deg, #ffd6f5, #ffeaff, #ffc8e8);
+  background-size: 400% 400%;
+  animation: bgAnim 12s infinite;
+  font-family: 'Arial';
+  overflow-x:hidden;
+  text-align:center;
+}
+
+@keyframes bgAnim {
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+.hidden{display:none;}
+
+#intro{
+  padding-top:120px;
+}
+
+#startBtn{
+  padding:14px 28px;
+  border:none;
+  background:#ff4fa3;
+  color:white;
+  font-size:18px;
+  border-radius:12px;
+  cursor:pointer;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.message{
+  margin:30px;
+  background:white;
+  padding:20px;
+  border-radius:20px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.12);
+  animation: fadeIn 1.6s;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+.sec{
+  margin-top:40px;
+  font-size:22px;
+  color:#ff2f9f;
+}
+
+.balloon-area{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  margin:20px;
+}
+
+.balloon{
+  width:70px;
+  height:90px;
+  background:#ff5cad;
+  border-radius:50% 50% 45% 45%;
+  cursor:pointer;
+  position:relative;
+  animation: float 3s infinite ease-in-out;
+}
+
+.balloon:after{
+  content:"";
+  width:4px;
+  height:25px;
+  background:#cc3f89;
+  position:absolute;
+  left:50%;
+  bottom:-23px;
+  transform:translateX(-50%);
+}
+
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-14px);}
+  100%{transform:translateY(0);}
+}
+
+#wordReveal{
+  margin:20px;
+  font-size:26px;
+  color:#ff007c;
+  font-weight:bold;
+  min-height:40px;
+}
+
+.carousel{
+  margin-top:25px;
+  display:flex;
+  overflow-x:scroll;
+  gap:15px;
+  padding:15px;
+}
+
+.carousel img{
+  width:260px;
+  border-radius:18px;
+  box-shadow:0 5px 12px rgba(0,0,0,0.25);
+  transition:0.3s;
+}
+
+.carousel img:hover{
+  transform:scale(1.06);
+}
